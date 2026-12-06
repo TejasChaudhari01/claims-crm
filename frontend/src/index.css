@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+:root {
+  --ink: #14221f;
+  --muted: #5c6f6a;
+  --paper: #f3f6f4;
+  --panel: #ffffff;
+  --line: #d5e0dc;
+  --teal: #0f3d3e;
+  --teal-mid: #1f6f6a;
+  --accent: #c45c26;
+  --danger: #b42318;
+  --warn: #b54708;
+  --ok: #067647;
+  --font-display: "Fraunces", Georgia, serif;
+  --font-body: "IBM Plex Sans", "Segoe UI", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  font-family: var(--font-body);
+  background:
+    radial-gradient(circle at top left, rgba(31, 111, 106, 0.08), transparent 32%),
+    linear-gradient(180deg, #eef3f1 0%, var(--paper) 40%, #e7eeeb 100%);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+.display {
+  font-family: var(--font-display);
+}
